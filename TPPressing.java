@@ -80,7 +80,7 @@ public class TPPressing {
         pressing.lister("Inconnu", "000", aujourdhui, aujourdhui);  */  
 
         // Menu interactif : depots et retraits
-        java.util.Scanner sc = Etablissement.SC;
+        java.util.Scanner sc = Etablissement.SC; //ceci est l'automatisation du TP
         String choix = "";
         while (!choix.equals("0")) {
             System.out.println();

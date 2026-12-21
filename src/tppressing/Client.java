@@ -6,7 +6,7 @@ import java.util.Objects;
 * CAROZZO Pierre
 */
 
-public class Client {
+public class Client { //ceci est la classe Client elle permet d'enregistrer un client 
     private String nom;
     private String tel;
     private String email;

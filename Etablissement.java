@@ -28,7 +28,7 @@ public class Etablissement {
     private static final String FICH_DEPOT = "depots.txt";
  
     static final Scanner SC = new Scanner(System.in);
-    private static final String[] PHASES = {"lavage", "sechage", "detachage", "repassage"};
+    private static final String[] PHASES = {"lavage", "sechage", "detachage", "repassage"}; //Tout les types de tâches
     private static final char[] CATEGORIES = {'A', 'B', 'C'};
  
     private String nom;          
